@@ -23,7 +23,7 @@ https://www.php.net/manual/en/migration86.php
 4. [New `clamp()` Function](https://www.php.net/manual/en/function.clamp.php).
 5. [New `SortDirection` Enum](https://www.php.net/manual/en/enum.sortdirection.php). [The PHP Foundation's blog](https://thephp.foundation/blog/2026/11/03/stdlib-investment/).
 6. [Readonly Property Defaults](https://www.php.net/manual/en/language.oop5.properties.php#language.oop5.properties.readonly-properties).
-7. Stream Error Handling.
+7. [Stream Error Handling](https://www.php.net/manual/en/stream.errors.handling.php). https://wiki.php.net/rfc/stream_errors
 8. DocComments for Function Parameters.
 9. New `ReflectionProperty::isReadable()` and `ReflectionProperty::isWritable()` Methods.
 
